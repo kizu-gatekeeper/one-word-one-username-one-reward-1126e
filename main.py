@@ -1,4 +1,4 @@
-"""Write the entrant's make.fun username to the output directory."""
+"""Write the entrant's make.fun username (the account handle kizu-gatekeeper) to the output directory."""
 
 import os
 
